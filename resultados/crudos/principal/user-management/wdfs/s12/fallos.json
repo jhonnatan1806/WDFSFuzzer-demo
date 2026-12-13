@@ -1,0 +1,66 @@
+[
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "permission",
+      "nulo"
+    ],
+    "first_index": 188,
+    "first_time": 3.618774,
+    "kind": "mut",
+    "sequence": [
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "GET /users",
+      "GET /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": 23,
+        "note": "DHRoF",
+        "permission": null
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T20:49:43.074+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"could not execute statement; SQL [n/a]; constraint [null]; nested exception is org.hibernate.exception.ConstraintViolationException: could not execute statement\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 10
+  },
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "id",
+      "nulo"
+    ],
+    "first_index": 330,
+    "first_time": 6.210508,
+    "kind": "mut",
+    "sequence": [
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "GET /users",
+      "POST /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": null,
+        "note": "PvBllrfr",
+        "permission": "P"
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T20:49:45.666+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"The given id must not be null!; nested exception is java.lang.IllegalArgumentException: The given id must not be null!\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 9
+  }
+]

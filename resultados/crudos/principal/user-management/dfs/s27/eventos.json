@@ -1,0 +1,242 @@
+[
+  {
+    "event": "rehidratacion_fallida",
+    "after": 384,
+    "prefijo": [
+      "GET /users",
+      "GET /users",
+      "POST /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 8
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 554,
+    "prefijo": [
+      "GET /users",
+      "GET /users",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/salt"
+    ],
+    "marcos_descartados": 9
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 577,
+    "prefijo": [
+      "GET /users",
+      "GET /users",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/permissions/{permissionKey}"
+    ],
+    "marcos_descartados": 5
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 622,
+    "prefijo": [
+      "GET /users",
+      "GET /users",
+      "GET /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 8
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 938,
+    "prefijo": [
+      "GET /users",
+      "GET /users",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 9
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1076,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "GET /users",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 12
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1137,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "GET /users",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 9
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1194,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "GET /users",
+      "GET /users/rbac/permissions"
+    ],
+    "marcos_descartados": 7
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1271,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "PUT /users/rbac/permissions",
+      "GET /users"
+    ],
+    "marcos_descartados": 13
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1296,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "PUT /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 12
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1308,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "PUT /users/rbac/permissions",
+      "POST /users/rbac/roles/{roleId}/permissions/{permissionKey}"
+    ],
+    "marcos_descartados": 14
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1310,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 13
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1367,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/roles"
+    ],
+    "marcos_descartados": 8
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1388,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 13
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1505,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/roles",
+      "GET /users/rbac/roles/{roleId}"
+    ],
+    "marcos_descartados": 7
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1518,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/roles",
+      "GET /users/rbac/salt"
+    ],
+    "marcos_descartados": 10
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1594,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 11
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1649,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "DELETE /users/rbac/roles/{roleId}/permissions/{permissionKey}"
+    ],
+    "marcos_descartados": 10
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1707,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 14
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1821,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/permissions"
+    ],
+    "marcos_descartados": 6
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1822,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 7
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1986,
+    "prefijo": [
+      "GET /users",
+      "POST /users/rbac/roles",
+      "DELETE /users/rbac/roles/{roleId}",
+      "GET /users/rbac/permissions"
+    ],
+    "marcos_descartados": 8
+  }
+]

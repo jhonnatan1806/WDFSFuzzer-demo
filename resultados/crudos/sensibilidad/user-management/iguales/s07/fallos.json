@@ -1,0 +1,66 @@
+[
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "permission",
+      "nulo"
+    ],
+    "first_index": 447,
+    "first_time": 10.153302,
+    "kind": "mut",
+    "sequence": [
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/roles/{roleId}",
+      "GET /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": 37,
+        "note": "TvB",
+        "permission": null
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T22:43:00.059+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"could not execute statement; SQL [n/a]; constraint [null]; nested exception is org.hibernate.exception.ConstraintViolationException: could not execute statement\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 18
+  },
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "id",
+      "nulo"
+    ],
+    "first_index": 569,
+    "first_time": 12.886725,
+    "kind": "mut",
+    "sequence": [
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/roles/{roleId}",
+      "POST /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": null,
+        "note": "x",
+        "permission": "mbWknONre"
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T22:43:02.792+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"The given id must not be null!; nested exception is java.lang.IllegalArgumentException: The given id must not be null!\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 17
+  }
+]

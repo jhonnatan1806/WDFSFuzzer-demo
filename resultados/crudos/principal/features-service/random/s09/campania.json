@@ -1,0 +1,23 @@
+{
+  "base_url": "http://localhost:8081",
+  "strategy": "random",
+  "B": 2000,
+  "L_max": 5,
+  "K_mut": 5,
+  "alpha": 0.4,
+  "beta": 0.3,
+  "gamma": 0.2,
+  "delta": 0.1,
+  "spec": "apis/features-service/openapi.json",
+  "semilla": 9,
+  "inicio_utc": "2026-11-18T19:42:02+00:00",
+  "iteraciones": null,
+  "secuencias_aleatorias": 1046,
+  "V": 18,
+  "E": 25,
+  "delta_max": 16,
+  "wdfs_version": "0.1.0",
+  "python": "3.12.10",
+  "n": 2000,
+  "fallos_unicos": 16
+}

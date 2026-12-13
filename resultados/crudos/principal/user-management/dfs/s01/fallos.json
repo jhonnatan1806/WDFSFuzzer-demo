@@ -1,0 +1,66 @@
+[
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "permission",
+      "nulo"
+    ],
+    "first_index": 372,
+    "first_time": 7.413698,
+    "kind": "mut",
+    "sequence": [
+      "GET /users/rbac/salt",
+      "GET /users/rbac/salt",
+      "POST /users/rbac/permissions",
+      "POST /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": 30,
+        "note": "mM",
+        "permission": null
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T20:19:20.296+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"could not execute statement; SQL [n/a]; constraint [null]; nested exception is org.hibernate.exception.ConstraintViolationException: could not execute statement\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 24
+  },
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "id",
+      "nulo"
+    ],
+    "first_index": 433,
+    "first_time": 8.498231,
+    "kind": "mut",
+    "sequence": [
+      "GET /users/rbac/salt",
+      "GET /users/rbac/salt",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": null,
+        "note": "VNPpG",
+        "permission": "oOR"
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T20:19:21.381+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"The given id must not be null!; nested exception is java.lang.IllegalArgumentException: The given id must not be null!\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 23
+  }
+]

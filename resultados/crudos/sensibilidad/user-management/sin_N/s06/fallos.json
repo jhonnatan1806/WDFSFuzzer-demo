@@ -1,0 +1,66 @@
+[
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "permission",
+      "nulo"
+    ],
+    "first_index": 239,
+    "first_time": 5.785429,
+    "kind": "mut",
+    "sequence": [
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": false,
+        "id": 15,
+        "note": "StWSa",
+        "permission": null
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T22:40:45.527+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"could not execute statement; SQL [n/a]; constraint [null]; nested exception is org.hibernate.exception.ConstraintViolationException: could not execute statement\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 11
+  },
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "id",
+      "nulo"
+    ],
+    "first_index": 322,
+    "first_time": 7.63648,
+    "kind": "mut",
+    "sequence": [
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions",
+      "POST /users/rbac/permissions",
+      "POST /users/rbac/roles/{roleId}/permissions/{permissionKey}",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": null,
+        "note": "UZYmJ",
+        "permission": "xZ"
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T22:40:47.378+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"The given id must not be null!; nested exception is java.lang.IllegalArgumentException: The given id must not be null!\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 11
+  }
+]

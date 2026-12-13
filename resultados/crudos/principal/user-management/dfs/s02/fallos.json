@@ -1,0 +1,66 @@
+[
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "permission",
+      "nulo"
+    ],
+    "first_index": 139,
+    "first_time": 2.625049,
+    "kind": "mut",
+    "sequence": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "GET /users",
+      "GET /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": false,
+        "id": 3,
+        "note": "zBGUkRaRn",
+        "permission": null
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T20:22:07.441+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"could not execute statement; SQL [n/a]; constraint [null]; nested exception is org.hibernate.exception.ConstraintViolationException: could not execute statement\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 23
+  },
+  {
+    "op": "PUT /users/rbac/permissions",
+    "origin": [
+      "id",
+      "nulo"
+    ],
+    "first_index": 187,
+    "first_time": 3.793881,
+    "kind": "mut",
+    "sequence": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "GET /users",
+      "POST /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "request": {
+      "op": "PUT /users/rbac/permissions",
+      "method": "PUT",
+      "path": "/users/rbac/permissions",
+      "query": {},
+      "refs": {},
+      "body": {
+        "enabled": true,
+        "id": null,
+        "note": "ZhEiTSV",
+        "permission": "u"
+      }
+    },
+    "response": "{\"timestamp\":\"2026-11-18T20:22:08.609+0000\",\"status\":500,\"error\":\"Internal Server Error\",\"message\":\"The given id must not be null!; nested exception is java.lang.IllegalArgumentException: The given id must not be null!\",\"path\":\"/users/rbac/permissions\"}",
+    "occurrences": 22
+  }
+]

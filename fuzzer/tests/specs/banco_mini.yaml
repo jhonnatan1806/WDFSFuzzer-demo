@@ -1,0 +1,168 @@
+# Especificación de prueba para M1 y M2. No corresponde a ninguna API real.
+openapi: 3.0.3
+info:
+  title: Banco mini
+  version: "1.0"
+servers:
+  - url: http://localhost:8080
+paths:
+  /salud:
+    get:
+      responses:
+        "200":
+          description: ok
+  /clientes:
+    get:
+      parameters:
+        - {name: pagina, in: query, schema: {type: integer, minimum: 1}}
+      responses:
+        "200":
+          description: lista
+          content:
+            application/json:
+              schema: {type: array, items: {$ref: "#/components/schemas/Cliente"}}
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/ClienteNuevo"}
+      responses:
+        "201":
+          description: creado
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Cliente"}
+        "400": {description: invalido}
+  /clientes/{clienteId}:
+    parameters:
+      - {$ref: "#/components/parameters/ClienteId"}
+    get:
+      responses:
+        "200":
+          description: ok
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Cliente"}
+    put:
+      requestBody:
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/ClienteNuevo"}
+      responses:
+        "200":
+          description: ok
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Cliente"}
+    delete:
+      responses:
+        "204": {description: eliminado}
+  /clientes/{clienteId}/cuentas:
+    parameters:
+      - {$ref: "#/components/parameters/ClienteId"}
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [moneda]
+              properties:
+                moneda: {type: string, enum: [PEN, USD]}
+      responses:
+        "201":
+          description: creada
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Cuenta"}
+  /cuentas/{cuentaId}:
+    get:
+      parameters:
+        - {name: cuentaId, in: path, required: true, schema: {type: integer}}
+      responses:
+        "200":
+          description: ok
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Cuenta"}
+  /transacciones:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json; charset=utf-8:
+            schema:
+              type: object
+              required: [cuenta_id, monto]
+              properties:
+                cuenta_id: {type: integer}
+                monto: {type: number, minimum: 0.01}
+                referenciaId: {type: string}
+      responses:
+        "201":
+          description: registrada
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: {type: integer}
+                  transaccionId: {type: integer}
+  /transacciones/{transaccionId}:
+    get:
+      parameters:
+        - {name: transaccionId, in: path, required: true, schema: {type: integer}}
+      responses:
+        "200": {description: ok}
+  /categorias:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [nombre, categoriaId]
+              properties:
+                nombre: {type: string}
+                categoriaId: {type: integer}
+      responses:
+        "201":
+          description: creada
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Categoria"}
+components:
+  parameters:
+    ClienteId:
+      name: clienteId
+      in: path
+      required: true
+      schema: {type: integer}
+  schemas:
+    ClienteNuevo:
+      type: object
+      required: [nombre]
+      properties:
+        nombre: {type: string, minLength: 1}
+    Cliente:
+      allOf:
+        - $ref: "#/components/schemas/ClienteNuevo"
+        - type: object
+          properties:
+            id: {type: integer}
+    Cuenta:
+      allOf:
+        - type: object
+          properties:
+            cuentaId: {type: integer}
+            saldo: {type: number}
+    Categoria:
+      type: object
+      properties:
+        id: {type: integer}
+        subcategorias:
+          type: array
+          items: {$ref: "#/components/schemas/Categoria"}

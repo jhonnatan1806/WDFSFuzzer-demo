@@ -1,0 +1,176 @@
+[
+  {
+    "event": "rehidratacion_fallida",
+    "after": 233,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 8
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 423,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "POST /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 15
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 702,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "GET /users",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 8
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 756,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 10
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 980,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "POST /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 2
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1144,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "GET /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 2
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1340,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "GET /users/rbac/salt",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 2
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1418,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/roles"
+    ],
+    "marcos_descartados": 2
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1549,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 4
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1800,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "GET /users",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 8
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1842,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions",
+      "GET /users/rbac/salt"
+    ],
+    "marcos_descartados": 8
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1861,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions",
+      "POST /users/rbac/roles"
+    ],
+    "marcos_descartados": 6
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1873,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions",
+      "GET /users/rbac/roles"
+    ],
+    "marcos_descartados": 4
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1957,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 4
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1958,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 2
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1977,
+    "prefijo": [
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/salt",
+      "POST /users/rbac/permissions",
+      "GET /users/rbac/permissions"
+    ],
+    "marcos_descartados": 4
+  }
+]

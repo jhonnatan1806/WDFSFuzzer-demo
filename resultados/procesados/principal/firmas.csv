@@ -1,0 +1,21 @@
+api,op,origen,wdfs,dfs,random,excepciones,ejemplo
+features-service,DELETE /products/{productName},nominal,0,0,30,org.javiermf.features.exceptions.ObjectNotFoundException,DELETE /products/uvjfU null
+features-service,DELETE /products/{productName}/configurations/{configurationName},nominal,30,11,30,java.lang.IllegalArgumentException,DELETE /products/xAl/configurations/W null
+features-service,DELETE /products/{productName}/configurations/{configurationName}/features/{featureName},nominal,30,0,30,java.lang.NullPointerException,DELETE /products/xAl/configurations/W/features/K null
+features-service,DELETE /products/{productName}/features/{featureName},nominal,30,10,30,org.javiermf.features.exceptions.ObjectNotFoundException,DELETE /products/xAl/features/K null
+features-service,GET /products/{productName},nominal,0,0,30,org.javiermf.features.exceptions.ObjectNotFoundException,GET /products/QADwcTDkA null
+features-service,GET /products/{productName}/configurations/{configurationName}/features,nominal,30,11,30,java.lang.NullPointerException,GET /products/tUTMMZesw/configurations/N/features null
+features-service,GET /products/{productName}/features,nominal,0,0,30,org.javiermf.features.exceptions.ObjectNotFoundException,GET /products/YYwYlubXx/features null
+features-service,POST /products/{productName}/configurations/{configurationName},nominal,0,0,30,org.javiermf.features.exceptions.ObjectNotFoundException,POST /products/R/configurations/F null
+features-service,POST /products/{productName}/configurations/{configurationName}/features/{featureName},nominal,30,0,30,java.lang.NullPointerException; org.javiermf.features.exceptions.DuplicatedObjectException,POST /products/MSdaBra/configurations/D/features/KbqgDAejl null
+features-service,POST /products/{productName}/constraints/excludes,nominal,0,0,30,org.javiermf.features.exceptions.ObjectNotFoundException,"POST /products/AVjoYzW/constraints/excludes {""sourceFeature"": ""mlxpbR"", ""excludedFeature"": ""VfGLpMUYA""}"
+features-service,POST /products/{productName}/constraints/requires,nominal,0,0,30,org.javiermf.features.exceptions.ObjectNotFoundException,"POST /products/PQnRJeaaN/constraints/requires {""sourceFeature"": ""QvaCOrFP"", ""requiredFeature"": ""Cje""}"
+features-service,POST /products/{productName}/features/{featureName},description/nulo,30,30,30,org.javiermf.features.exceptions.DuplicatedObjectException,"POST /products/DPd/features/nPEfqbHa {""description"": null}"
+features-service,POST /products/{productName}/features/{featureName},description/tipo_incompatible,30,30,30,org.javiermf.features.exceptions.DuplicatedObjectException,"POST /products/DPd/features/nPEfqbHa {""description"": 12345}"
+features-service,POST /products/{productName}/features/{featureName},description/vacio,30,30,30,org.javiermf.features.exceptions.DuplicatedObjectException,"POST /products/YYflGY/features/Lb {""description"": """"}"
+features-service,POST /products/{productName}/features/{featureName},featureName/nulo,2,6,16,org.javiermf.features.exceptions.DuplicatedObjectException,"POST /products/W/features/null {""description"": ""BxjVaRj""}"
+features-service,POST /products/{productName}/features/{featureName},featureName/tipo_incompatible,1,6,13,org.javiermf.features.exceptions.DuplicatedObjectException,"POST /products/W/features/12345 {""description"": ""BxjVaRj""}"
+features-service,POST /products/{productName}/features/{featureName},nominal,0,0,30,org.javiermf.features.exceptions.ObjectNotFoundException,"POST /products/nPEfqbHa/features/JYLBNWC {""description"": ""PebRwNa""}"
+features-service,PUT /products/{productName}/features/{featureName},nominal,30,10,30,org.javiermf.features.exceptions.ObjectNotFoundException,"PUT /products/tUTMMZesw/features/TyT {""description"": ""VAzBRRS""}"
+user-management,PUT /users/rbac/permissions,id/nulo,30,30,30,java.lang.IllegalArgumentException,"PUT /users/rbac/permissions {""enabled"": true, ""id"": null, ""note"": ""xpmTkk"", ""permission"": ""GJI""}"
+user-management,PUT /users/rbac/permissions,permission/nulo,30,30,30,org.hibernate.exception.ConstraintViolationException,"PUT /users/rbac/permissions {""enabled"": false, ""id"": 31, ""note"": ""tRqgkFKfs"", ""permission"": null}"

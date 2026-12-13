@@ -1,0 +1,396 @@
+[
+  {
+    "op": "POST /products/{productName}/constraints/excludes",
+    "origin": "nominal",
+    "first_index": 1,
+    "first_time": 0.401931,
+    "kind": "exp",
+    "sequence": [
+      "POST /products/{productName}/constraints/excludes"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/constraints/excludes",
+      "method": "POST",
+      "path": "/products/nmZyRyHh/constraints/excludes",
+      "query": {},
+      "refs": {},
+      "body": {
+        "sourceFeature": "EgVy",
+        "excludedFeature": "FV"
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id nmZyRyHh has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id nmZyRyHh has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id nmZyRyHh has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)",
+    "occurrences": 82
+  },
+  {
+    "op": "GET /products/{productName}",
+    "origin": "nominal",
+    "first_index": 4,
+    "first_time": 0.558555,
+    "kind": "exp",
+    "sequence": [
+      "GET /products",
+      "GET /products/{productName}/configurations",
+      "GET /products/{productName}"
+    ],
+    "request": {
+      "op": "GET /products/{productName}",
+      "method": "GET",
+      "path": "/products/iX",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id iX has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id iX has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id iX has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.springframew",
+    "occurrences": 67
+  },
+  {
+    "op": "PUT /products/{productName}/features/{featureName}",
+    "origin": "nominal",
+    "first_index": 5,
+    "first_time": 0.591142,
+    "kind": "exp",
+    "sequence": [
+      "PUT /products/{productName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "PUT /products/{productName}/features/{featureName}",
+      "method": "PUT",
+      "path": "/products/Q/features/yLTLV",
+      "query": {},
+      "refs": {},
+      "body": {
+        "description": "p"
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Q has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Q has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Q has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.springframework",
+    "occurrences": 96
+  },
+  {
+    "op": "DELETE /products/{productName}/configurations/{configurationName}",
+    "origin": "nominal",
+    "first_index": 6,
+    "first_time": 0.607957,
+    "kind": "exp",
+    "sequence": [
+      "DELETE /products/{productName}/configurations/{configurationName}"
+    ],
+    "request": {
+      "op": "DELETE /products/{productName}/configurations/{configurationName}",
+      "method": "DELETE",
+      "path": "/products/LDYgtbz/configurations/YwGpA",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.springframework.dao.InvalidDataAccessApiUsageException: attempt to create delete event with null entity; nested exception is java.lang.IllegalArgumentException: attempt to create delete event with null entity</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.springframework.dao.InvalidDataAccessApiUsageException: attempt to create delete event with null entity; nested exception is java.lang.IllegalArgumentException: attempt to create delete event with null entity</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.springframework.dao.InvalidDataAccessApiUsageException: attempt to create delete event with null entity; nested exception is java.lang.IllegalArgumentException: attempt to create delete event with null entity\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glass",
+    "occurrences": 97
+  },
+  {
+    "op": "GET /products/{productName}/configurations/{configurationName}/features",
+    "origin": "nominal",
+    "first_index": 7,
+    "first_time": 0.631253,
+    "kind": "exp",
+    "sequence": [
+      "GET /products/{productName}/configurations/{configurationName}/features"
+    ],
+    "request": {
+      "op": "GET /products/{productName}/configurations/{configurationName}/features",
+      "method": "GET",
+      "path": "/products/DBvmrVb/configurations/ZIiSY/features",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - java.lang.NullPointerException</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>java.lang.NullPointerException</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: java.lang.NullPointerException\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:197)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.javi",
+    "occurrences": 98
+  },
+  {
+    "op": "POST /products/{productName}/features/{featureName}",
+    "origin": "nominal",
+    "first_index": 8,
+    "first_time": 0.644391,
+    "kind": "exp",
+    "sequence": [
+      "POST /products/{productName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/features/{featureName}",
+      "method": "POST",
+      "path": "/products/odSZe/features/vh",
+      "query": {},
+      "refs": {},
+      "body": {
+        "description": "Lk"
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id odSZe has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id odSZe has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id odSZe has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.spr",
+    "occurrences": 72
+  },
+  {
+    "op": "DELETE /products/{productName}",
+    "origin": "nominal",
+    "first_index": 16,
+    "first_time": 0.769261,
+    "kind": "exp",
+    "sequence": [
+      "POST /products/{productName}",
+      "DELETE /products/{productName}",
+      "GET /products/{productName}/configurations/{configurationName}",
+      "DELETE /products/{productName}"
+    ],
+    "request": {
+      "op": "DELETE /products/{productName}",
+      "method": "DELETE",
+      "path": "/products/fYQoGLWwn",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id fYQoGLWwn has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id fYQoGLWwn has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id fYQoGLWwn has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:1",
+    "occurrences": 88
+  },
+  {
+    "op": "DELETE /products/{productName}/features/{featureName}",
+    "origin": "nominal",
+    "first_index": 35,
+    "first_time": 1.020953,
+    "kind": "exp",
+    "sequence": [
+      "DELETE /products/{productName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "DELETE /products/{productName}/features/{featureName}",
+      "method": "DELETE",
+      "path": "/products/Uxlg/features/XqRDSrReG",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Uxlg has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Uxlg has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Uxlg has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.spring",
+    "occurrences": 116
+  },
+  {
+    "op": "DELETE /products/{productName}/configurations/{configurationName}/features/{featureName}",
+    "origin": "nominal",
+    "first_index": 45,
+    "first_time": 1.113904,
+    "kind": "exp",
+    "sequence": [
+      "GET /products/{productName}/configurations",
+      "DELETE /products/{productName}/configurations/{configurationName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "DELETE /products/{productName}/configurations/{configurationName}/features/{featureName}",
+      "method": "DELETE",
+      "path": "/products/conBvyO/configurations/S/features/ccz",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - java.lang.NullPointerException</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>java.lang.NullPointerException</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: java.lang.NullPointerException\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:197)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.javi",
+    "occurrences": 96
+  },
+  {
+    "op": "GET /products/{productName}/features",
+    "origin": "nominal",
+    "first_index": 48,
+    "first_time": 1.161262,
+    "kind": "exp",
+    "sequence": [
+      "GET /products/{productName}/features"
+    ],
+    "request": {
+      "op": "GET /products/{productName}/features",
+      "method": "GET",
+      "path": "/products/PDcxHCH/features",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id PDcxHCH has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id PDcxHCH has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id PDcxHCH has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\to",
+    "occurrences": 78
+  },
+  {
+    "op": "POST /products/{productName}/configurations/{configurationName}",
+    "origin": "nominal",
+    "first_index": 50,
+    "first_time": 1.183282,
+    "kind": "exp",
+    "sequence": [
+      "GET /products/{productName}/configurations",
+      "POST /products/{productName}/configurations/{configurationName}"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/configurations/{configurationName}",
+      "method": "POST",
+      "path": "/products/cGNqXva/configurations/BKdw",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id cGNqXva has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id cGNqXva has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id cGNqXva has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\to",
+    "occurrences": 65
+  },
+  {
+    "op": "POST /products/{productName}/configurations/{configurationName}/features/{featureName}",
+    "origin": "nominal",
+    "first_index": 52,
+    "first_time": 1.20021,
+    "kind": "exp",
+    "sequence": [
+      "POST /products/{productName}/configurations/{configurationName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/configurations/{configurationName}/features/{featureName}",
+      "method": "POST",
+      "path": "/products/B/configurations/It/features/r",
+      "query": {},
+      "refs": {}
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - java.lang.NullPointerException</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>java.lang.NullPointerException</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: java.lang.NullPointerException\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:197)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.javi",
+    "occurrences": 96
+  },
+  {
+    "op": "POST /products/{productName}/constraints/requires",
+    "origin": "nominal",
+    "first_index": 89,
+    "first_time": 1.824912,
+    "kind": "exp",
+    "sequence": [
+      "POST /products/{productName}/constraints/requires"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/constraints/requires",
+      "method": "POST",
+      "path": "/products/Azar/constraints/requires",
+      "query": {},
+      "refs": {},
+      "body": {
+        "sourceFeature": "kBbA",
+        "requiredFeature": "foIhyeWb"
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Azar has not been found</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Azar has not been found</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.ObjectNotFoundException: Object with id Azar has not been found\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.spring",
+    "occurrences": 69
+  },
+  {
+    "op": "POST /products/{productName}/features/{featureName}",
+    "origin": [
+      "description",
+      "nulo"
+    ],
+    "first_index": 211,
+    "first_time": 3.38116,
+    "kind": "mut",
+    "sequence": [
+      "POST /products/{productName}",
+      "DELETE /products/{productName}/constraints/{constraintId}",
+      "POST /products/{productName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/features/{featureName}",
+      "method": "POST",
+      "path": "/products/BQnUBMOM/features/OuiSLXVn",
+      "query": {},
+      "refs": {
+        "product": "BQnUBMOM"
+      },
+      "body": {
+        "description": null
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.DuplicatedObjectException: Object with id OuiSLXVn already exists</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.DuplicatedObjectException: Object with id OuiSLXVn already exists</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.DuplicatedObjectException: Object with id OuiSLXVn already exists\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.",
+    "occurrences": 4
+  },
+  {
+    "op": "POST /products/{productName}/features/{featureName}",
+    "origin": [
+      "description",
+      "tipo_incompatible"
+    ],
+    "first_index": 213,
+    "first_time": 3.39586,
+    "kind": "mut",
+    "sequence": [
+      "POST /products/{productName}",
+      "DELETE /products/{productName}/constraints/{constraintId}",
+      "POST /products/{productName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/features/{featureName}",
+      "method": "POST",
+      "path": "/products/BQnUBMOM/features/OuiSLXVn",
+      "query": {},
+      "refs": {
+        "product": "BQnUBMOM"
+      },
+      "body": {
+        "description": 12345
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.DuplicatedObjectException: Object with id OuiSLXVn already exists</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.DuplicatedObjectException: Object with id OuiSLXVn already exists</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.DuplicatedObjectException: Object with id OuiSLXVn already exists\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.",
+    "occurrences": 4
+  },
+  {
+    "op": "POST /products/{productName}/features/{featureName}",
+    "origin": [
+      "description",
+      "vacio"
+    ],
+    "first_index": 453,
+    "first_time": 6.923132,
+    "kind": "mut",
+    "sequence": [
+      "POST /products/{productName}",
+      "GET /products/{productName}/configurations",
+      "POST /products/{productName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/features/{featureName}",
+      "method": "POST",
+      "path": "/products/sSGv/features/rGXDI",
+      "query": {},
+      "refs": {
+        "product": "sSGv"
+      },
+      "body": {
+        "description": ""
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.DuplicatedObjectException: Object with id rGXDI already exists</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.DuplicatedObjectException: Object with id rGXDI already exists</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.DuplicatedObjectException: Object with id rGXDI already exists\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.springfra",
+    "occurrences": 4
+  },
+  {
+    "op": "POST /products/{productName}/features/{featureName}",
+    "origin": [
+      "featureName",
+      "nulo"
+    ],
+    "first_index": 1913,
+    "first_time": 25.604155,
+    "kind": "mut",
+    "sequence": [
+      "POST /products/{productName}",
+      "GET /products/{productName}/configurations/{configurationName}",
+      "POST /products/{productName}/features/{featureName}",
+      "PUT /products/{productName}/features/{featureName}",
+      "POST /products/{productName}/features/{featureName}"
+    ],
+    "request": {
+      "op": "POST /products/{productName}/features/{featureName}",
+      "method": "POST",
+      "path": "/products/gNxfCi/features/null",
+      "query": {},
+      "refs": {
+        "product": "gNxfCi"
+      },
+      "body": {
+        "description": "VpMJTrh"
+      },
+      "media": "application/x-www-form-urlencoded"
+    },
+    "response": "<!DOCTYPE html><html><head><title>Apache Tomcat/8.5.11 - Error report</title><style type=\"text/css\">h1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} h2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} h3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} body {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} b {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} p {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;} a {color:black;} a.name {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style> </head><body><h1>HTTP Status 500 - org.javiermf.features.exceptions.DuplicatedObjectException: Object with id null already exists</h1><div class=\"line\"></div><p><b>type</b> Exception report</p><p><b>message</b> <u>org.javiermf.features.exceptions.DuplicatedObjectException: Object with id null already exists</u></p><p><b>description</b> <u>The server encountered an internal error that prevented it from fulfilling this request.</u></p><p><b>exception</b></p><pre>javax.servlet.ServletException: org.javiermf.features.exceptions.DuplicatedObjectException: Object with id null already exists\n\torg.glassfish.jersey.servlet.WebComponent.serviceImpl(WebComponent.java:489)\n\torg.glassfish.jersey.servlet.WebComponent.service(WebComponent.java:427)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:388)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:341)\n\torg.glassfish.jersey.servlet.ServletContainer.service(ServletContainer.java:228)\n\torg.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:52)\n\torg.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:99)\n\torg.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:107)\n\torg.springframew",
+    "occurrences": 1
+  }
+]

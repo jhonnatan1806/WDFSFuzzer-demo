@@ -1,0 +1,101 @@
+[
+  {
+    "event": "rehidratacion_fallida",
+    "after": 600,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/permissions",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 6
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 892,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/permissions",
+      "GET /users/rbac/permissions",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 7
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1062,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/roles",
+      "GET /users",
+      "POST /users/rbac/roles"
+    ],
+    "marcos_descartados": 3
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1237,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/roles",
+      "GET /users/rbac/permissions",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 9
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1408,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/roles",
+      "GET /users/rbac/roles",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 3
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1562,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/roles",
+      "GET /users/rbac/salt",
+      "PUT /users/rbac/permissions"
+    ],
+    "marcos_descartados": 11
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1941,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/roles",
+      "POST /users/rbac/roles",
+      "GET /users/rbac/salt"
+    ],
+    "marcos_descartados": 4
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1955,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/roles",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/permissions"
+    ],
+    "marcos_descartados": 12
+  },
+  {
+    "event": "rehidratacion_fallida",
+    "after": 1969,
+    "prefijo": [
+      "GET /users",
+      "GET /users/rbac/roles",
+      "POST /users/rbac/roles",
+      "POST /users/rbac/roles"
+    ],
+    "marcos_descartados": 6
+  }
+]

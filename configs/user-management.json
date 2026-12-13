@@ -1,0 +1,7 @@
+{
+  "spec": "../apis/user-management/openapi.json",
+  "base_url": "http://localhost:8082",
+  "strategy": "wdfs",
+  "B": 2000, "L_max": 5, "K_mut": 5,
+  "alpha": 0.4, "beta": 0.3, "gamma": 0.2, "delta": 0.1
+}

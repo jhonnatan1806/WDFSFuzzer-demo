@@ -1,0 +1,27 @@
+{
+  "comun": {
+    "B": 2000,
+    "L_max": 5,
+    "K_mut": 5
+  },
+  "base": {
+    "alpha": 0.4,
+    "beta": 0.3,
+    "gamma": 0.2,
+    "delta": 0.1
+  },
+  "M": 30,
+  "estrategias": [
+    "wdfs",
+    "dfs",
+    "random"
+  ],
+  "coeficientes": {
+    "base": {
+      "alpha": 0.4,
+      "beta": 0.3,
+      "gamma": 0.2,
+      "delta": 0.1
+    }
+  }
+}

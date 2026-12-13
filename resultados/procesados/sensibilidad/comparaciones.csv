@@ -1,0 +1,31 @@
+api,metrica,A,B_,m,m2,med_A,q1_A,q3_A,med_B,q1_B,q3_B,veredicto
+features-service,N500,iguales,base,10,10,11.0,11.0,11.0,11.0,11.0,11.0,sin diferencia clara
+features-service,TSV,iguales,base,10,10,97.93,97.91250000000001,97.93,97.93,97.92,97.93,sin diferencia clara
+features-service,FU500,iguales,base,10,10,9.0,9.0,9.0,9.0,9.0,9.0,sin diferencia clara
+features-service,N500,sin_H,base,10,10,23.5,16.0,30.25,11.0,11.0,11.0,peor
+features-service,TSV,sin_H,base,10,10,99.56,99.51,99.56,97.93,97.92,97.93,mejor
+features-service,FU500,sin_H,base,10,10,5.0,5.0,5.0,9.0,9.0,9.0,peor
+features-service,N500,sin_F,base,10,10,11.0,11.0,11.0,11.0,11.0,11.0,sin diferencia clara
+features-service,TSV,sin_F,base,10,10,97.93,97.92,97.93,97.93,97.92,97.93,sin diferencia clara
+features-service,FU500,sin_F,base,10,10,9.0,9.0,9.0,9.0,9.0,9.0,sin diferencia clara
+features-service,N500,sin_N,base,10,10,11.0,11.0,11.0,11.0,11.0,11.0,sin diferencia clara
+features-service,TSV,sin_N,base,10,10,97.92,97.86499999999998,97.93,97.93,97.92,97.93,sin diferencia clara
+features-service,FU500,sin_N,base,10,10,9.0,9.0,9.75,9.0,9.0,9.0,sin diferencia clara
+features-service,N500,sin_R,base,10,10,11.0,11.0,11.0,11.0,11.0,11.0,sin diferencia clara
+features-service,TSV,sin_R,base,10,10,97.875,97.5325,97.92,97.93,97.92,97.93,sin diferencia clara
+features-service,FU500,sin_R,base,10,10,9.0,9.0,9.0,9.0,9.0,9.0,sin diferencia clara
+user-management,N500,iguales,base,10,10,125.5,83.0,168.75,81.5,41.0,161.75,sin diferencia clara
+user-management,TSV,iguales,base,10,10,77.86,76.07999999999998,78.55000000000001,77.465,77.21000000000001,78.87,sin diferencia clara
+user-management,FU500,iguales,base,10,10,2.0,2.0,2.0,2.0,2.0,2.0,sin diferencia clara
+user-management,N500,sin_H,base,10,10,169.5,96.25,254.0,81.5,41.0,161.75,sin diferencia clara
+user-management,TSV,sin_H,base,10,10,73.435,70.88499999999999,75.96000000000001,77.465,77.21000000000001,78.87,peor
+user-management,FU500,sin_H,base,10,10,2.0,2.0,2.0,2.0,2.0,2.0,sin diferencia clara
+user-management,N500,sin_F,base,10,10,157.5,101.5,197.75,81.5,41.0,161.75,sin diferencia clara
+user-management,TSV,sin_F,base,10,10,70.55,70.17,71.3225,77.465,77.21000000000001,78.87,peor
+user-management,FU500,sin_F,base,10,10,2.0,2.0,2.0,2.0,2.0,2.0,sin diferencia clara
+user-management,N500,sin_N,base,10,10,128.0,81.75,212.75,81.5,41.0,161.75,sin diferencia clara
+user-management,TSV,sin_N,base,10,10,78.33,77.375,78.91749999999999,77.465,77.21000000000001,78.87,sin diferencia clara
+user-management,FU500,sin_N,base,10,10,2.0,2.0,2.0,2.0,2.0,2.0,sin diferencia clara
+user-management,N500,sin_R,base,10,10,176.5,124.25,208.0,81.5,41.0,161.75,sin diferencia clara
+user-management,TSV,sin_R,base,10,10,74.49000000000001,73.815,75.3725,77.465,77.21000000000001,78.87,peor
+user-management,FU500,sin_R,base,10,10,2.0,2.0,2.0,2.0,2.0,2.0,sin diferencia clara

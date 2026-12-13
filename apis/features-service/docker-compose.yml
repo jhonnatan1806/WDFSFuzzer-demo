@@ -1,0 +1,16 @@
+# features-service del EMB. Antes: bash scripts/build_emb.sh (desde la raíz del repositorio).
+# Levantar:   docker compose up -d --build --wait
+# Reiniciar el estado entre campañas (base H2 en memoria):
+#             docker compose restart
+services:
+  features-service:
+    build: .
+    image: wdfs/features-service:emb-v4.3.0
+    container_name: features-service
+    ports:
+      - "8081:8080"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://localhost:8080/swagger.json || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 40
